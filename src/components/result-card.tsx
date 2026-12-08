@@ -124,7 +124,7 @@ export function ResultCard({
 
             {result.snippet && (
               <p className="text-xs text-muted-foreground line-clamp-2 leading-relaxed italic">
-                "{result.snippet}"
+                &ldquo;{result.snippet}&rdquo;
               </p>
             )}
           </div>
@@ -312,7 +312,7 @@ export function ResultCard({
                 Cuplikan Halaman Terkait ({pageDisplay || "Bagian Relevan"}):
               </span>
               <p className="text-xs text-foreground/80 leading-relaxed line-clamp-3 italic">
-                "{result.snippet}"
+                &ldquo;{result.snippet}&rdquo;
               </p>
             </div>
           ) : null}

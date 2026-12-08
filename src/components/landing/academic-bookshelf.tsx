@@ -9,7 +9,7 @@ import { Library, Sparkles, BookOpen } from "lucide-react";
 
 export function AcademicBookshelf() {
   const [activeDocId, setActiveDocId] = useState<string | null>(null);
-  const [summaryDoc, setSummaryDoc] = useState<{ id: string; title: string; type: any } | null>(null);
+  const [summaryDoc, setSummaryDoc] = useState<{ id: string; title: string; type: string } | null>(null);
 
   const activeDoc = FEATURED_DOCUMENTS.find((d) => d.document_id === activeDocId);
 

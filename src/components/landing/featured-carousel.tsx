@@ -17,7 +17,7 @@ interface FeaturedCarouselProps {
 export function FeaturedCarousel({ onSearchTopic }: FeaturedCarouselProps) {
   const [selectedDoc, setSelectedDoc] = useState<SearchResult | null>(null);
   const [readerDocId, setReaderDocId] = useState<string | null>(null);
-  const [summaryDoc, setSummaryDoc] = useState<{ id: string; title: string; type: any } | null>(null);
+  const [summaryDoc, setSummaryDoc] = useState<{ id: string; title: string; type: string } | null>(null);
 
   return (
     <section className="py-14 sm:py-20 bg-zinc-50/50 dark:bg-zinc-900/30 border-b border-zinc-200/80 dark:border-zinc-800">

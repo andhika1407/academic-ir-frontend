@@ -82,8 +82,8 @@ export function SummaryDialog({
     try {
       const res = await fetchDocumentSummary(documentId, DEFAULT_SUMMARY_SENTENCES, forceRefresh);
       setDocSummary(res);
-    } catch (err: any) {
-      setDocError(err?.message ?? "Gagal memuat ringkasan dokumen");
+    } catch (err: unknown) {
+      setDocError(err instanceof Error ? err.message : "Gagal memuat ringkasan dokumen");
     } finally {
       setDocLoading(false);
     }
@@ -96,8 +96,8 @@ export function SummaryDialog({
     try {
       const res = await fetchQuerySummary(documentId, activeQuery, DEFAULT_SUMMARY_SENTENCES, forceRefresh);
       setQuerySummary(res);
-    } catch (err: any) {
-      setQueryError(err?.message ?? "Gagal memuat ringkasan relevan");
+    } catch (err: unknown) {
+      setQueryError(err instanceof Error ? err.message : "Gagal memuat ringkasan relevan");
     } finally {
       setQueryLoading(false);
     }
