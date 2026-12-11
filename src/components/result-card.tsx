@@ -294,8 +294,8 @@ export function ResultCard({
             </p>
           )}
 
-          {/* Snippet / Abstract Preview */}
-          {result.abstract ? (
+          {/* Abstract & Snippet Preview */}
+          {result.abstract && (
             <div className="space-y-0.5 bg-zinc-50/70 dark:bg-zinc-900/50 p-2.5 rounded-md border border-zinc-100 dark:border-zinc-800">
               <span className="text-[10px] font-semibold uppercase tracking-wider text-primary/80 flex items-center gap-1">
                 <FileText className="h-3 w-3" />
@@ -305,7 +305,9 @@ export function ResultCard({
                 {result.abstract}
               </p>
             </div>
-          ) : result.snippet ? (
+          )}
+
+          {result.snippet && (
             <div className="space-y-0.5 bg-zinc-50/70 dark:bg-zinc-900/50 p-2.5 rounded-md border border-zinc-100 dark:border-zinc-800">
               <span className="text-[10px] font-medium text-muted-foreground flex items-center gap-1">
                 <FileText className="h-3 w-3" />
@@ -315,7 +317,7 @@ export function ResultCard({
                 &ldquo;{result.snippet}&rdquo;
               </p>
             </div>
-          ) : null}
+          )}
 
           {/* Keywords */}
           {result.keywords.length > 0 && (
